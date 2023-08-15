@@ -159,4 +159,4 @@ While the syntax varies, one thing remains constant: the emphasis on readability
 - Note similar to `python` you don't have a fixed number of indentations. You can have multiple indentations as long as a single code block has the same indentation and nested code blocks have more than the parent code block's indentation. 
 
 
-Next page: [Codeblock Loop Statements](Codeblock‐Loop‐Statements)
+Next page: [Codeblock Loop Statements](Codeblock-Loop-Statements)
