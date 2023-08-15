@@ -61,13 +61,13 @@ else
     
     print('Non-positive')
 ```
+<br/>
 
+<br/>
 
 ##### _Python-Style Syntax_
 
-<br/>
 
-<br/>
 
 
 > Here we write the condition keyword and condition separated by `n` number of spaces `' '` and put `:` at the end in the first line. Then we write all statement(s) below them with a fixed number of indentations.
@@ -106,6 +106,35 @@ else {
 }
 ```
 
+<br/>
+
+<br/>
+
+<br/>
+
+#### Spetial Types
+
+##### _If else in one line with colon (Recommended when >1 statements are present)_
+
+> Here we write `if` keyword and condition, separated by `n` number of spaces `' '`. Then we put a colon and any statement(s) after it in the same line will be executed untill `else` keyword is encountered from where `else` codeblock will start. After `else` keyword we put colon to seperate statement(s) from `else`. After colon all statement(s) in the same line will be executed when `else` is insstructed to run. 
+
+```python
+if x > 0: print('Positive') else: print('Non-positive')
+```
+
+<br/>
+
+<br/>
+
+##### _If else in one line (Recommended when only 1 statement present)_
+
+> Here we write `if` keyword and condition, separated by `n` number of spaces `' '`. Then any statement(s) after it in the same line will be executed untill `else` keyword is encountered from where `else` codeblock will start and after `else` keyword all statement(s) in the same line will be executed when `else` is instructed to run. 
+
+```python
+if x > 0 print('Positive') else print('Non-positive')
+```
+
+TODO:1 - Add function return, range, function etc. cases here.
 
 <br/>
 
@@ -125,7 +154,7 @@ While the syntax varies, one thing remains constant: the emphasis on readability
 <br/>
 
 ### Important Note
-- Throughout this page, we used single-line statements as one statement only but it can have more than 1 statement separated by end statement character [TODO: character]
+- Throughout this page, we used single-line statements as one statement only but it can have more than 1 statement separated by end statement character [TODO:2 - character]
 
 - Note similar to `python` you don't have a fixed number of indentations. You can have multiple indentations as long as a single code block has the same indentation and nested code blocks have more than the parent code block's indentation. 
 
