@@ -25,3 +25,5 @@ NewPy is an exciting new programming language that aims to provide a user-friend
 NewPy aims to be a language that not only stands atop Python but also brings a new level of clarity, efficiency, and innovation to your coding experience. We invite you to join our community, explore the language's features, and contribute to its growth.
 
 Stay tuned for more updates, tutorials, and resources as we work together to make NewPy a top choice for programmers seeking a modern and powerful coding language.
+
+next page: [Conditional statement codeblock](wiki/Codeblock-Conditional-Statements)
