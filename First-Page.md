@@ -26,4 +26,4 @@ NewPy aims to be a language that not only stands atop Python but also brings a n
 
 Stay tuned for more updates, tutorials, and resources as we work together to make NewPy a top choice for programmers seeking a modern and powerful coding language.
 
-next page: [Conditional statement codeblock](Codeblock-Conditional-Statements)
+Next page: [Conditional statement codeblock](Codeblock-Conditional-Statements)
