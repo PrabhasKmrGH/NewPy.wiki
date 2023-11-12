@@ -81,7 +81,16 @@ Welcome to the NewPy coding community! To ensure consistency and readability in 
 - Same rules apply to multiline
 
 
-## 4. Code Readability & Comments
+## 4. Function rules:
+
+- Always specify **Type hints** using `->`
+
+  ```python
+  def Function() -> None:
+    print("Foo")
+  ```
+
+## 5. Code Readability & Comments
 
 - Write code with variables and names to be so clear that comments are most of the time not required to be used.
 
