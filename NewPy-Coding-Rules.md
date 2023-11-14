@@ -78,7 +78,7 @@ Welcome to the NewPy coding community! To ensure consistency and readability in 
   print("Hello, World!")
   ```
 
-- Same rules apply to multiline
+- For multiline always use 3 single quote `’’’...’’’`. Double quote `”””` is reserved for [doc strings](#6-doc-strings) only. 
 
 
 ## 4. Function rules:
@@ -97,7 +97,7 @@ Welcome to the NewPy coding community! To ensure consistency and readability in 
     print(mess)
   ```
 
-> Tip for new programmers: When you use default value you don't need to specify Type setting as by the value it is understood. However if the default value type would be different than when needed, then specify in the doc string. And Welcome To Python 😄 
+> Tip for new programmers: When you use default value you don't need to specify Type setting as by the value it is understood. However if the default value type would be different than when needed, then specify in the [doc strings](#6-doc-strings). And Welcome To Python 😄 
 
 - Helper functions contains `_` based on following rules:
 
@@ -126,7 +126,7 @@ Welcome to the NewPy coding community! To ensure consistency and readability in 
   # This is line 2
   ```
 
-- Use docstrings for functions and classes. Refer Doc String Guidelines below.
+- Use docstrings for functions and classes. Refer [doc strings](#6-doc-strings) Guidelines below.
 
 ```python
 def Variable():
