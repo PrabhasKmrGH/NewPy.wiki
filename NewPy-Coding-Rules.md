@@ -83,12 +83,35 @@ Welcome to the NewPy coding community! To ensure consistency and readability in 
 
 ## 4. Function rules:
 
-- Always specify **Type hints** using `->`
+- **Type setting** using `->` for Functions are compulsory.
 
   ```python
   def Function() -> None:
     print("Foo")
   ```
+
+- **Type setting** using `:` for Functions' arguments are compulsory.
+
+  ```python
+  def Function(mess:str) -> None:
+    print(mess)
+  ```
+
+> Tip for new programmers: When you use default value you don't need to specify Type setting as by the value it is understood. However if the default value type would be different than when needed, then specify in the doc string. And Welcome To Python 😄 
+
+- Helper functions contains `_` based on following rules:
+
+  - Those functions that are inside class or object are meant only to be used within the class only, regardless whether it's allowed or not: Use 2 `__` at the START ONLY.
+
+    ```python 
+    def __Helper(): pass
+    ```
+
+  - Those functions that are not inside any class or object live in the global scope of that file contains. And aren't very specific function to the file purpose and can be useful by other file: Should use 1 `_` at the START ONLY.
+
+    ```python 
+    def _Helper(): pass
+    ```
 
 ## 5. Code Readability & Comments
 
@@ -103,7 +126,7 @@ Welcome to the NewPy coding community! To ensure consistency and readability in 
   # This is line 2
   ```
 
-- Use docstrings for functions and classes. Use 3 double quotes `"""`, even for single line
+- Use docstrings for functions and classes. Refer Doc String Guidelines below.
 
 ```python
 def Variable():
@@ -119,3 +142,78 @@ def Variable():
 - Avoid complexity
 
 > If your code doesn't work, we don't care about how fast it didn't work
+
+## 6. Doc strings
+
+### Functions & methods
+
+- Use 3 double quotes only `"""`
+
+- Use below format:
+
+```python
+"""
+<Description> and if multi line use '- ' for list. Also description is not restraint at the start. Can be anywhere. Refer to Example 2.
+        
+Args: <--- Can be ignored when no args are taken
+  <name> (<type>): <Use>
+
+Raises: <-- can be ignored when no raise statements are there.
+  <Error raises>: <When or why>
+
+ Returns:
+  <type>: <description, if not None>
+""" 
+```
+
+Example 1: 
+
+```python
+def ScopeAdder(self, name:str) -> bool:
+
+  """
+  Adds new element to self.scope representing new code block scope
+        
+  Args:
+    name (str): It is the name of Scope by User that is requested to be added.
+
+  Raises:
+    errorManager.MoreScopesThanIndex: Refer to errorManager
+    errorManager.MoreScopesIndex: Refer to errorManager
+
+   Returns:
+    bool: Its output describes wether the function was able to add it sucessfuly or not.
+  """
+```
+
+Example 2:
+
+```python
+def __GarbageHandler(self, mode:str, extraArgs=None) -> None:
+  """
+  - This is Executing function for all actions related to deletion and maintainance of variables.
+
+
+  Args:
+    mode (str): described below
+    extraArgs (List, optional): It is used as extra arguments when needed; every mode will list them below if they need it. Defaults to None.    
+            
+  - It consits of multiple modes, each performing required task.
+            
+  - unsucessful addition of Scope: This reduces the ScopeCounter or drops the latest scope
+            
+  - Uknown error in addition of Scope: 
+    - This is situation when unexpected error happened and it reports and call to shutdown
+    - Requires [Name of error, Scope name] in extraArgs
+        
+  Returns: None
+        
+  """
+```
+
+> This format can be generated for most of the time using [autoDocstring - Python Docstring Generator](https://marketplace.visualstudio.com/items?itemName=njpwerner.autodocstring) VS Code extension by [Nils Werner](https://marketplace.visualstudio.com/publishers/njpwerner)
+
+
+- Doc String will be rendered as markdown so be cautious. 
+
+> For example: `#` in Markdown will render heading but you could have used it as list bullet. That is why `-` is told above to use for multiline. 
